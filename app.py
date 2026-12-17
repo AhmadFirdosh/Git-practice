@@ -1,4 +1,5 @@
 def login(username, password):
+    print("Checking credentials...")
     if username == "admin" and password == "admin123":
         return "Login successful"
     return "Invalid credentials"
