@@ -4,5 +4,6 @@ def login(username, password):
     return "Invalid credentials"
 
 print("*"*40)
+print("#"*40)
 print("Welcome to the login system....")
 print(login("admin", "admin123"))
