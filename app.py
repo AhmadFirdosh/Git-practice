@@ -1,3 +1,4 @@
+print("Login Function designed to authenticate users based on their username and password.")
 def login(username, password):
     print("Checking credentials...")
     if username == "admin" and password == "admin123":
