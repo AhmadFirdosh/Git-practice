@@ -6,6 +6,7 @@ def login(username, password):
     return "Invalid credentials"
 
 print("Change made in Login_Page firdosh's world")
+print("~"*50)
 print("*"*50)
 print("#"*40)
 print("~"*50)
