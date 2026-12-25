@@ -5,7 +5,7 @@ def login(username, password):
         return "Login successful"
     return "Invalid credentials"
 
-print("Change made in Login_Page at line-8")
+print("Change made in Login_Page")
 print("*"*50)
 print("#"*40)
 print("Welcome to the login system man")
