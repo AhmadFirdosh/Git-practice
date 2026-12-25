@@ -8,6 +8,7 @@ def login(username, password):
 print("Change made in Login_Page firdosh's world")
 print("*"*50)
 print("#"*40)
+print("~"*50)
 print("Welcome to the login system man")
 print(login("admin", "admin123"))
 print("End..End...")
