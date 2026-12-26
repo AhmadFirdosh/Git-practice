@@ -2,7 +2,9 @@ print("Login Function designed to authenticate users based on their username and
 def login(username, password):
     print("Checking credentials...")
     if username == "admin" and password == "admin123":
+        print("Verifying credentials...")
         return "Login successful"
+    print("Verifying credentials...")
     return "Invalid credentials"
 
 print("Change made in Login_Page firdosh's world")
